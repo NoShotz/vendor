@@ -5,7 +5,7 @@
 ## SavedVariables: Vendor_CustomRuleDefinitions, Vendor_Settings, Vendor_debug, Vendor_Profiles, Vendor_StaticLists, Vendor_CustomLists, Vendor_History, Vendor_AccountSettings, Vendor_XX_InstanceInfo, Vendor_XX_LootInfo
 ## SavedVariablesPerCharacter: Vendor_RulesConfig, Vendor_ActiveProfile, Vendor_Character_Data
 ## Author: Thoekh of Sargeras & Buskin of Lightbringer
-## OptionalDeps: Adibags, BetterBags
+## OptionalDeps: Adibags, BetterBags, ForeverLevelingBiS
 ## IconTexture: 2484341
 ## X-Curse-Project-ID: 297511
 

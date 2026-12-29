@@ -324,7 +324,7 @@ local functionDefinitions =
     {
         Name = "IsInEquipmentSet",
         Documentation = L["HELP_ISINEQUIPMENTSET_TEXT"],
-        Supported={ Retail=true, Classic=false, RetailNext=true, ClassicCurrent=true },
+        Supported={ Retail=true, Forever=true, Classic=false, RetailNext=true, ClassicCurrent=true },
         Function = function(...)
             local setsToCheck = {...}
             local inSets = Functions:GetEquipmentSetsForGUID(GUID)
@@ -347,7 +347,7 @@ local functionDefinitions =
     {
         Name = "HasProfession",
         Documentation = L["HELP_HASPROFESSION"],
-        Supported={ Retail=true, Classic=true, RetailNext=true, ClassicCurrent=true },
+        Supported={ Retail=true, Forever=true, Classic=true, RetailNext=true, ClassicCurrent=true },
         Function = function(...)
             local profsToCheck = {...}
             local prof1Id, prof2Id = Functions:GetProfessionIds()

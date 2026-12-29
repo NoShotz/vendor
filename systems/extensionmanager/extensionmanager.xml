@@ -6,4 +6,5 @@
     <Include file="extension_cimi.lua"/>
     <Include file="extension_att.lua"/>
     <Include file="extension_auctionator.lua"/>
+    <Include file="extension_flbis.lua"/>
 </Ui>
